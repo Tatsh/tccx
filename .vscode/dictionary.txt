@@ -76,6 +76,7 @@ preapprove
 preapproved
 procs
 profdata
+publickey
 pycache
 pyinstaller
 pylock
