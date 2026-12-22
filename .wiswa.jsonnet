@@ -6,6 +6,10 @@
   description: "Research on Apple's Transparency, Consent & Control (TCC) system.",
   custom_project_badges: [
     {
+      anchor: '[![pages-build-deployment](https://github.com/Tatsh/tccx/actions/workflows/pages/pages-build-deployment/badge.svg)]',
+      href: 'https://tatsh.github.io/tccx/',
+    },
+    {
       anchor: '[![Tests](https://github.com/Tatsh/tccx/actions/workflows/tests.yml/badge.svg)]',
       href: 'https://github.com/Tatsh/tccx/actions/workflows/tests.yml',
     },
@@ -19,6 +23,19 @@
   project_type: 'docs-only',
   supported_python_versions: ['3.13', '3.14'],
   want_codeql: false,
+  docs_pyproject+: {
+    project+: {
+      description: 'Reverse-engineering notes for macOS TCC/SIP and tcc-preapprove, a Swift CLI for TCC pre-approval.',
+      keywords: ['macos', 'privacy', 'reverse engineering', 'security', 'sip', 'swift', 'tcc'],
+      license: 'MIT',
+      readme: 'README.md',
+      urls: {
+        homepage: 'https://tatsh.github.io/tccx/',
+        issues: 'https://github.com/Tatsh/tccx/issues',
+        repository: 'https://github.com/Tatsh/tccx',
+      },
+    },
+  },
   cz+: {
     commitizen+: {
       remove_path_prefixes: ['Sources'],

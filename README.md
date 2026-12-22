@@ -10,6 +10,7 @@
 [![Stargazers](https://img.shields.io/github/stars/Tatsh/tccx?logo=github&style=flat)](https://github.com/Tatsh/tccx/stargazers)
 [![pre-commit.ci status](https://results.pre-commit.ci/badge/github/Tatsh/tccx/master.svg)](https://results.pre-commit.ci/latest/github/Tatsh/tccx/master)
 [![Prettier](https://img.shields.io/badge/Prettier-black?logo=prettier)](https://prettier.io/)
+[![pages-build-deployment](https://github.com/Tatsh/tccx/actions/workflows/pages/pages-build-deployment/badge.svg)](https://tatsh.github.io/tccx/)
 [![Tests](https://github.com/Tatsh/tccx/actions/workflows/tests.yml/badge.svg)](https://github.com/Tatsh/tccx/actions/workflows/tests.yml)
 [![Coverage Status](https://coveralls.io/repos/github/Tatsh/tccx/badge.svg?branch=master)](https://coveralls.io/github/Tatsh/tccx?branch=master)
 
