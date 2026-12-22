@@ -189,8 +189,10 @@ System/admin services - **system DB**:
    These strings differ from many online tables (which label 3 as "User Set", etc.). Those tables
    describe a different/newer build. For 10.15.6, trust this enum.
 
-The ``csreq`` contract (from ``-[TCCDAccessIdentity matchesCodeRequirementData:]`` @ ``0x10001f1c5``)
------------------------------------------------------------------------------------------------------
+``csreq`` contract
+------------------
+
+Decompiled from ``-[TCCDAccessIdentity matchesCodeRequirementData:]`` at ``0x10001f1c5``.
 
 .. code-block:: c
 
@@ -277,9 +279,9 @@ Version caveats
 ---------------
 
 Everything here applies to **10.15.6**. On macOS 11/12+: the ``access`` schema gained columns
-(``boot_uuid``, ``last_reminded``, ``pid``, ``responsible``, …), ``auth_value`` gained ``3``\ =limited,
-the DB write path tightened to SIP-off only, and the cache-reload behaviour changed. Re-check
-``.schema access`` and re-read ``GetAuthReasonString`` on the target OS.
+(``boot_uuid``, ``last_reminded``, ``pid``, ``responsible``, …), ``auth_value`` gained
+``3``\ =limited, the DB write path tightened to SIP-off only, and the cache-reload behaviour
+changed. Re-check ``.schema access`` and re-read ``GetAuthReasonString`` on the target OS.
 
 The two blockers (why direct writes need SIP off, and why there is no shortcut)
 --------------------------------------------------------------------------------
@@ -420,7 +422,8 @@ Profiles**, and it will show as installed. But the ``com.apple.TCC.configuration
 payload is special-cased: its grants are **only applied when the profile is delivered by MDM**, and
 that enrolment must be **user-approved (UAMDM)** or the device **supervised** (ADE / Apple
 Configurator). A manually double-clicked PPPC profile on a non-MDM Mac installs but grants
-**nothing** - this restriction exists so a rogue ``.mobileconfig`` cannot self-grant Full Disk Access.
+**nothing** - this restriction exists so a rogue ``.mobileconfig`` cannot self-grant Full Disk
+Access.
 
 Also: ``sudo profiles install -path …`` for configuration profiles was **removed in macOS 11+** (the
 CLI can still ``list``/``remove``). So on 11+ with no MDM there is *no* path to an effective PPPC
@@ -494,8 +497,9 @@ Verify it took
   profile's ``CodeRequirement`` *string* at install), ``Authorization``
   (``Allow``/``Deny``/``AllowStandardUserToSetSystemService``), ``Allowed`` (legacy bool),
   ``StaticCode``, plus AppleEvents ``AEReceiver*``. The code-requirement check uses the same
-  ``matchesCodeRequirementData:`` → ``SecRequirementCreateWithData`` path as DB grants; ``tcc-preapprove profile`` emits these keys (``CodeRequirement`` string +
-  ``Authorization`` + ``Allowed``).
+  ``matchesCodeRequirementData:`` → ``SecRequirementCreateWithData`` path as DB grants;
+  ``tcc-preapprove profile`` emits these keys (``CodeRequirement`` string + ``Authorization`` +
+  ``Allowed``).
 - The evaluation returns an auth **value** (``2``\ =allow / ``0``\ =deny / ``1``\ =no-decision); the
   result is reported under the **Override Policy** reason (vs ``Service Policy`` for DB grants) and
   logged as ``Override: eval: matched …; result: Auth:…``.
