@@ -19,7 +19,7 @@ concrete repository change, do not edit project files.
 ---
 
 - Do not explain project structure or conventions in comments or docstrings.
-- Use 2 spaces for indentation.
+- Use 4 spaces for indentation in Swift and 2 spaces elsewhere.
 - Files must end with a single newline character.
 - Lines must not exceed 100 characters, inclusive.
 - Line endings must be Unix-style (LF).
