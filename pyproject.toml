@@ -1,35 +1,31 @@
+[dependency-groups]
+dev = ["commitizen>=4.20.1", "cz-path>=0.0.7"]
+docs = [
+  "doc8>=2.0.0",
+  "esbonio>=2.1.0",
+  "restructuredtext-lint>=2.0.2",
+  "sphinx-immaterial>=0.13.12",
+  "sphinx>=9.2.0; python_version >= \"3.13\""
+]
+
 [project]
-authors = [{ name = "Andrew Udvare", email = "audvare@gmail.com" }]
 dependencies = []
-description = "Reverse-engineering notes for macOS TCC/SIP and tcc-preapprove, a Swift CLI for TCC pre-approval."
-keywords = ["macos", "tcc", "sip", "privacy", "reverse engineering", "security", "swift"]
-license = "MIT"
+description = "Research on Apple's Transparency, Consent & Control (TCC) system."
 name = "tccx"
-readme = "README.md"
 requires-python = ">=3.13"
 version = "0.0.4"
 
-[project.urls]
-homepage = "https://tatsh.github.io/tccx/"
-issues = "https://github.com/Tatsh/tccx/issues"
-repository = "https://github.com/Tatsh/tccx"
+[[project.authors]]
+email = "audvare@gmail.com"
+name = "Andrew Udvare"
 
-[dependency-groups]
-docs = [
-  "autodoc-pydantic>=2.2.0",
-  "doc8>=2.0.0",
-  "enum-tools[sphinx]>=0.13.0",
-  "esbonio>=2.0.0",
-  "restructuredtext-lint>=2.0.2",
-  "sphinx-click>=6.2.0",
-  "sphinx-datatables>=1.0.0",
-  "sphinx-immaterial>=0.13.9",
-  "sphinx>=9.1.0",
-  "tomlkit>=0.15.1",
-]
-
+[tool]
 [tool.doc8]
+ignore-path = ["docs/_build"]
 max-line-length = 100
 
 [tool.uv]
+constraint-dependencies = ["roman<5.3"]
+default-groups = "all"
+exclude-newer = "1 week"
 package = false

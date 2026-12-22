@@ -39,6 +39,16 @@ repos:
     repo: 'https://github.com/pre-commit/pre-commit-hooks'
     rev: 'v6.0.0'
   - hooks:
+      - id: 'uv-lock'
+        stages:
+          - 'pre-push'
+      - args:
+          - '--all-groups'
+          - '--frozen'
+        id: 'uv-sync'
+    repo: 'https://github.com/astral-sh/uv-pre-commit'
+    rev: '0.14.0'
+  - hooks:
       - id: 'check-github-actions'
       - id: 'check-github-workflows'
       - args:

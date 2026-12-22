@@ -3,8 +3,7 @@ amfi's
 apfs
 appbundles
 atoken
-autobuild
-autodoc
+blader
 bputil
 bsky
 byref
@@ -15,13 +14,11 @@ commitizen
 conds
 configurator
 coveragerc
-coverallsapp
 csrctl
 csreq
 csrutil
+cutoff
 dashcam
-datatable
-datatables
 developerfiles
 dlopen
 dlsym
@@ -38,7 +35,6 @@ esbonio
 foxundermoon
 fulldisk
 genindex
-ghidra
 globaltoc
 googlecode
 handoff
@@ -49,7 +45,6 @@ instr
 iterm
 jamf
 jinja
-jsonnet
 jsonschema
 kandji
 kext
@@ -81,9 +76,7 @@ preapprove
 preapproved
 procs
 profdata
-publickey
 pycache
-pydantic
 pyinstaller
 pylock
 pyproject
@@ -97,8 +90,6 @@ setuid
 setxattr
 shellcheck
 shellformat
-snapcraft
-sphinxcontrib
 statusline
 strftime
 swiftlang
@@ -109,7 +100,6 @@ tccd's
 tccutil
 tccx
 toctree
-tomlkit
 uamdm
 udvare
 unbootable
@@ -121,7 +111,6 @@ userspace
 vendored
 venv
 virtualenv
-winget
 wiswa
 wiswa's
 writable

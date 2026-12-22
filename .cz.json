@@ -8,10 +8,10 @@
       "CITATION.cff",
       "README.md",
       "package.json",
+      "pyproject.toml",
       "Package.swift",
       "Sources/tcc-preapprove/Commands.swift",
-      "man/tcc-preapprove.1",
-      "pyproject.toml"
+      "man/tcc-preapprove.1"
     ],
     "version_provider": "npm",
     "version_scheme": "semver"

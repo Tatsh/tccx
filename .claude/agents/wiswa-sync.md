@@ -9,8 +9,7 @@ Reflects changes made to Wiswa-managed files back into `.wiswa.jsonnet`.
 
 ## Role
 
-When a managed file is modified directly (e.g. manual
-`package.json` or `.pre-commit-config.yaml` edits, etc.), you
+When a managed file is modified directly (e.g. manual edits to generated config files, etc.), you
 update `.wiswa.jsonnet` so that running Wiswa
 again would produce the same result.
 
@@ -83,14 +82,11 @@ transformation is needed.
 | `.cz.json`                | `cz+:`                |
 | `snapcraft.yaml`          | `snapcraft+:`         |
 
-For example, if a script is added to `package.json`, the override in `.wiswa.jsonnet` is
-`package_json+: { scripts+: { ... } }`.
-
 ## Workflow
 
 1. **Read the current `.wiswa.jsonnet`** to understand existing overrides.
 
-2. **Read the changed managed files** (e.g. `package.json`, `.pre-commit-config.yaml`)
+2. **Read the changed managed files** (e.g. `package.json`)
    to identify what changed.
 
 3. **Read the relevant defaults** (`defaults.libsonnet`, etc.)
