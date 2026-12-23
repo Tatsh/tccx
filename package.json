@@ -1,7 +1,7 @@
 {
   "_wiswa": {
     "commandLine": "wiswa -q",
-    "lastRun": "2026-12-23T16:35:05Z",
+    "lastRun": "2026-12-23T16:38:10Z",
     "version": "a0355b1"
   },
   "contributors": ["Andrew Udvare <audvare@gmail.com>"],
@@ -43,7 +43,7 @@
     ],
     "useGitignore": true
   },
-  "description": "Research on Apple's Transparency, Consent & Control (TCC) system.",
+  "description": "Reverse-engineering notes for macOS TCC/SIP and tcc-preapprove, a Swift CLI for TCC pre-approval.",
   "devDependencies": {
     "@prettier/plugin-xml": "^3.4.2",
     "cspell": "^10.7.0",
@@ -55,7 +55,16 @@
   },
   "files": ["LICENSE.txt", "Package.swift", "README.md", "Sources", "docs"],
   "homepage": "https://tatsh.github.io/tccx/",
-  "keywords": ["apple", "ios", "macos", "reverse engineering", "sip", "tcc"],
+  "keywords": [
+    "command line",
+    "macos",
+    "privacy",
+    "reverse engineering",
+    "security",
+    "sip",
+    "swift",
+    "tcc"
+  ],
   "license": "MIT",
   "markdownlint-cli2": {
     "config": {

@@ -10,6 +10,10 @@
       href: 'https://tatsh.github.io/tccx/',
     },
     {
+      anchor: '[![Build](https://github.com/Tatsh/tccx/actions/workflows/release.yml/badge.svg)]',
+      href: 'https://github.com/Tatsh/tccx/actions/workflows/release.yml',
+    },
+    {
       anchor: '[![Tests](https://github.com/Tatsh/tccx/actions/workflows/tests.yml/badge.svg)]',
       href: 'https://github.com/Tatsh/tccx/actions/workflows/tests.yml',
     },
@@ -17,13 +21,25 @@
       anchor: '[![Coverage Status](https://coveralls.io/repos/github/Tatsh/tccx/badge.svg?branch=master)]',
       href: 'https://coveralls.io/github/Tatsh/tccx?branch=master',
     },
+    {
+      anchor: '[![Swift](https://img.shields.io/badge/Swift-5.7-orange?logo=swift&logoColor=white)]',
+      href: 'https://swift.org/',
+    },
+    {
+      anchor: '[![Platform: macOS](https://img.shields.io/badge/platform-macOS-lightgrey?logo=apple)]',
+      href: 'https://developer.apple.com/macos/',
+    },
   ],
   documentation_uri: 'https://tccx.readthedocs.io',
   license: 'MIT',
   project_type: 'docs-only',
   supported_python_versions: ['3.13', '3.14'],
   want_codeql: false,
-  citation+: { 'date-released': '2026-07-09' },
+  citation+: {
+    license: 'MIT',
+    'repository-code': 'https://github.com/Tatsh/tccx',
+    url: 'https://github.com/Tatsh/tccx',
+  },
   docs_pyproject+: {
     project+: {
       description: 'Reverse-engineering notes for macOS TCC/SIP and tcc-preapprove, a Swift CLI for TCC pre-approval.',
@@ -71,7 +87,18 @@
     },
   },
   package_json+: {
+    description: 'Reverse-engineering notes for macOS TCC/SIP and tcc-preapprove, a Swift CLI for TCC pre-approval.',
     files: ['LICENSE.txt', 'Package.swift', 'README.md', 'Sources', 'docs'],
+    keywords: [
+      'command line',
+      'macos',
+      'privacy',
+      'reverse engineering',
+      'security',
+      'sip',
+      'swift',
+      'tcc',
+    ],
     private: true,
     cspell+: {
       ignorePaths+: ['.build/**', 'TCC.framework/**', 'tcc.rep/**'],
