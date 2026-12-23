@@ -23,6 +23,7 @@
   project_type: 'docs-only',
   supported_python_versions: ['3.13', '3.14'],
   want_codeql: false,
+  citation+: { 'date-released': '2026-07-09' },
   docs_pyproject+: {
     project+: {
       description: 'Reverse-engineering notes for macOS TCC/SIP and tcc-preapprove, a Swift CLI for TCC pre-approval.',
@@ -70,6 +71,7 @@
     },
   },
   package_json+: {
+    files: ['LICENSE.txt', 'Package.swift', 'README.md', 'Sources', 'docs'],
     private: true,
     cspell+: {
       ignorePaths+: ['.build/**', 'TCC.framework/**', 'tcc.rep/**'],

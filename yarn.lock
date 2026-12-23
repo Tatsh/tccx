@@ -628,9 +628,9 @@ __metadata:
   linkType: hard
 
 "@streetsidesoftware/auto-resolve-map@npm:^1.0.0":
-  version: 1.0.1
-  resolution: "@streetsidesoftware/auto-resolve-map@npm:1.0.1"
-  checksum: 10c0/eeb1ebdb7f1e6676035ea3196f4559249c831989daefd66fb80a3e265ba22be2563d0fdabeefca12263bb79581c0b1fa0c4a707663a52f2558c72ba3801d32e6
+  version: 1.0.2
+  resolution: "@streetsidesoftware/auto-resolve-map@npm:1.0.2"
+  checksum: 10c0/8067a4ec7fed241d0f10a1940ac61c5721eaa4a63cab86e7d4f2e92e23cce8322f8b566d4b131969d3caa2466d0d288e48a79081b53ad73dce25ba6e09feb0f5
   languageName: node
   linkType: hard
 
