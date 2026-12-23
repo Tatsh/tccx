@@ -7,6 +7,24 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+## [0.0.5] - 2026-12-23
+
+### Changed
+
+- The `csreq` contract section in the TCC internals documentation has a shorter heading. The
+  decompiled method and its address moved into the section body, and the section anchor changed.
+
+### Fixed
+
+- The package files list again includes `Package.swift`, `Sources`, and `docs`, and lists the
+  licence file as `LICENSE.txt`.
+- `CITATION.cff` again records the licence, the repository, and the project URL.
+- The documentation badges match the README badges, and the License badge links to `LICENSE.txt`.
+
+### Removed
+
+- The duplicate `LICENSE` file. `LICENSE.txt` is the licence file.
+
 ## [0.0.4] - 2026-07-09
 
 ### Fixed
